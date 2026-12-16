@@ -1,94 +1,111 @@
-# Oi! Eu sou a Sofia 👋
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=7DD3FC&center=true&vCenter=true&width=500&lines=Estudante+de+Sistemas+de+Informação;Explorando+o+universo+Front-end;Apaixonada+por+tecnologia+e+criatividade;Transformando+ideias+em+projetos!" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1E4E6B&height=190&section=header&text=Sofia%20Marques%20Ferreira&fontSize=38&fontColor=FFFFFF&fontAlignY=38" width="100%" alt="Sofia Marques Ferreira" />
 
-<p align="center">
-  🩵 Tecnologia &nbsp; • &nbsp; Criatividade &nbsp; • &nbsp; Aprendizado constante
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1200&color=7DD3FC&center=true&vCenter=true&width=460&height=40&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Aprendendo+com+a+m%C3%A3o+na+massa;Transformando+ideias+em+projetos;Construindo+minha+carreira+em+tech" alt="Frases sobre a jornada de Sofia" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:7DD3FC&height=3&section=header" width="100%" />
-</p>
+<p><strong>Tenho iniciativa, aprendo na prática e construo minha carreira com dedicação.</strong></p>
 
-### 🩵 Sobre mim
+<a href="https://www.linkedin.com/in/sofia-marques-59b087292/">
+  <img src="https://img.shields.io/badge/LinkedIn-Vamos_nos_conectar-7DD3FC?style=for-the-badge&labelColor=0D1117" alt="LinkedIn de Sofia Marques" />
+</a>
 
-Sou estudante de **Sistemas de Informação** e estou construindo minha jornada no mundo da tecnologia.
+</div>
 
-Gosto de transformar ideias em projetos, explorar novas ferramentas e aprender colocando a mão na massa. Tenho um carinho especial pelo desenvolvimento web, principalmente pela criação de interfaces e pela experiência de quem utiliza uma aplicação.
+<br />
 
-Também tenho interesse na área de dados e em como a tecnologia pode transformar informações em soluções e novas possibilidades.
+<h2 align="center">✦ Sobre mim</h2>
 
-Acredito que cada projeto é uma oportunidade de aprender, experimentar e evoluir. 🚀
+Oi! Eu sou a Sofia, tenho 20 anos e estou no **5º semestre de Sistemas de Informação**.
 
-### ✨ O que me move
+É colocando a mão na massa que eu mais aprendo: tirando uma ideia do papel, testando ferramentas e descobrindo como melhorar a cada projeto. Ainda tenho muito a aprender, e é justamente isso que me motiva a continuar construindo.
 
-- 🎨 Criar interfaces bonitas, intuitivas e funcionais.
-- 💻 Desenvolver projetos e explorar novas tecnologias.
-- 📊 Aprender sobre dados e suas possibilidades.
-- 💡 Transformar ideias em soluções reais.
-- 🚀 Evoluir constantemente na área de tecnologia.
+<h2 align="center">✦ O que me move</h2>
 
-### 🛠️ Tecnologias e ferramentas
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=7DD3FC" />
-  <img src="https://img.shields.io/badge/XAMPP-000000?style=for-the-badge&logo=xampp&logoColor=7DD3FC" />
-</p>
+| 🎨 Interfaces | 🌐 Web | 📊 Dados |
+|:---:|:---:|:---:|
+| Front-end e UI/UX | Desenvolvimento e inovação | Banco de dados, análise e visualização |
 
-### 📊 Minha atividade no GitHub
+</div>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sofiamarques20&show_icons=true&hide_border=true&bg_color=000000&title_color=7DD3FC&icon_color=7DD3FC&text_color=FFFFFF&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiamarques20&layout=compact&hide_border=true&bg_color=000000&title_color=7DD3FC&text_color=FFFFFF" />
-</p>
+<h2 align="center">✦ Minha caixa de ferramentas</h2>
 
-### 💻 Projetos em destaque
+<div align="center">
 
-**🍕 D'Guste Pizzaria Artesanal**
+<p><strong>Tecnologias que estou desenvolvendo</strong></p>
 
-Desenvolvimento de um site para uma pizzaria, com apresentação da marca, cardápio, carrinho e finalização de pedidos pelo WhatsApp.
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=7DD3FC" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css&logoColor=7DD3FC" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=7DD3FC" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=7DD3FC" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=7DD3FC" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=7DD3FC" alt="PHP" />
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=7DD3FC" alt="MySQL" />
 
-🔗 [Acessar repositório](https://github.com/sofiamarques20/pizzariadguste)
+<p><strong>Ferramentas que já utilizei</strong></p>
 
-**🤝 Conecta APAE**
+<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge" alt="Visual Studio Code" />
+<img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=7DD3FC" alt="Vite" />
+<img src="https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=7DD3FC" alt="XAMPP" />
+<img src="https://img.shields.io/badge/Netlify-0D1117?style=for-the-badge&logo=netlify&logoColor=7DD3FC" alt="Netlify" />
 
-Projeto acadêmico que utiliza a tecnologia como ferramenta para criar conexões e contribuir com uma iniciativa de impacto social.
+</div>
 
-🔗 [Acessar repositório](https://github.com/sofiamarques20/conectaapae)
+<h2 align="center">✦ Projetos em destaque</h2>
 
-### 🎯 Meus objetivos
+<h3 align="center">🍕 D'Guste Pizzaria Artesanal</h3>
 
-Continuar aprendendo, desenvolver projetos cada vez melhores e conquistar oportunidades para crescer profissionalmente na área de tecnologia.
+<div align="center">
 
-Quero transformar conhecimento em prática e construir uma trajetória da qual eu possa me orgulhar.
+<a href="https://github.com/sofiamarques20/pizzariadguste">
+  <img src="https://github-stats-extended.vercel.app/api/pin?username=sofiamarques20&repo=pizzariadguste&bg_color=0D1117&title_color=7DD3FC&text_color=E5E7EB&icon_color=7DD3FC&border_color=1E4E6B" alt="Repositório D'Guste Pizzaria" />
+</a>
 
-### 📫 Vamos nos conectar?
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sofia-marques-59b087292/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" />
-  </a>
-  <a href="https://github.com/sofiamarques20">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=7DD3FC" />
-  </a>
-</p>
+Site para uma pizzaria artesanal, pensado para levar o cliente do cardápio até o pedido.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7DD3FC,100:000000&height=3&section=footer" width="100%" />
-</p>
+- Apresentação da marca e cardápio por categorias
+- Carrinho e personalização de pedidos
+- Finalização pelo WhatsApp
 
-<p align="center">
-  🩵 <i>Um projeto de cada vez, um aprendizado a cada dia.</i>
-</p>
+<p align="center"><a href="https://github.com/sofiamarques20/pizzariadguste"><strong>Ver repositório →</strong></a></p>
+
+<h3 align="center">🤝 Conecta APAE</h3>
+
+<div align="center">
+
+<a href="https://github.com/sofiamarques20/conectaapae">
+  <img src="https://github-stats-extended.vercel.app/api/pin?username=sofiamarques20&repo=conectaapae&bg_color=0D1117&title_color=7DD3FC&text_color=E5E7EB&icon_color=7DD3FC&border_color=1E4E6B" alt="Repositório Conecta APAE" />
+</a>
+
+</div>
+
+Projeto acadêmico que propõe usar a tecnologia para contribuir com uma iniciativa de **impacto social**.
+
+<p align="center"><a href="https://github.com/sofiamarques20/conectaapae"><strong>Ver repositório →</strong></a></p>
+
+<h2 align="center">✦ Meu GitHub em números</h2>
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=sofiamarques20&show_icons=true&hide_rank=true&hide_border=true&locale=pt-br&bg_color=0D1117&title_color=7DD3FC&text_color=E5E7EB&icon_color=7DD3FC" alt="Estatísticas do GitHub de Sofia" />
+
+<br />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=sofiamarques20&layout=compact&hide_border=true&locale=pt-br&bg_color=0D1117&title_color=7DD3FC&text_color=E5E7EB" alt="Linguagens mais utilizadas por Sofia" />
+
+</div>
+
+<br />
+
+<div align="center">
+
+<p><em>"Cada projeto é um passo: começo com curiosidade e termino sabendo um pouco mais."</em></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1E4E6B&height=100&section=footer" width="100%" alt="" />
+
+</div>
