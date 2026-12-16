@@ -48,12 +48,6 @@ Continuar evoluindo, criar projetos práticos e conquistar oportunidades para cr
 - 🍕 [pizzariadguste](https://github.com/sofiamarques20/pizzariadguste)
 - 🤝 [conectaapae](https://github.com/sofiamarques20/conectaapae)
 
-### 📊 Minhas estatísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sofiamarques20&show_icons=true&locale=pt-br&theme=transparent&title_color=7DD3FC&icon_color=7DD3FC&text_color=ffffff&bg_color=000000&border_color=7DD3FC" height="150" />
-</p>
-
 ### 📫 Vamos conversar?
 
 <p align="center">
