@@ -1,16 +1,32 @@
-## Hi there 👋
+Olá! Eu sou a Sofia 👋
 
-<!--
-**sofiamarques20/sofiamarques20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Sistemas de Informação.
 
-Here are some ideas to get you started:
+💻 Estou desenvolvendo meus conhecimentos na área de Tecnologia da Informação, com interesse em desenvolvimento web, especialmente Front-end, e na área de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Atualmente, estou aprendendo e explorando tecnologias para desenvolvimento de aplicações e criação de projetos que unam funcionalidade e uma boa experiência para o usuário.
+
+💡 Interesses
+
+- Desenvolvimento Front-end
+- Desenvolvimento Web
+- Análise e visualização de dados
+- Tecnologia e inovação
+
+🛠️ Tecnologias e ferramentas
+
+- HTML e CSS
+- JavaScript e TypeScript
+- React
+- Tailwind CSS
+- Git e GitHub
+- Vite
+- Netlify
+
+🎯 Objetivo
+
+Continuar aprendendo, desenvolver projetos práticos, aprimorar minhas habilidades e conquistar oportunidades para crescer profissionalmente na área de tecnologia.
+
+---
+
+✨ Sempre aprendendo e buscando novos desafios!
