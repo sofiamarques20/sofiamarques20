@@ -1,32 +1,63 @@
-Olá! Eu sou a Sofia 👋
+<h1 align="center">Oi, eu sou a Sofia 👋</h1>
 
-🎓 Estudante de Sistemas de Informação.
+<p align="center">
+  Estudante de Sistemas de Informação<br>
+  apaixonada por <b>front-end</b> e <b>dados</b> 🩵
+</p>
 
-💻 Estou desenvolvendo meus conhecimentos na área de Tecnologia da Informação, com interesse em desenvolvimento web, especialmente Front-end, e na área de dados.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=7DD3FC&center=true&vCenter=true&width=450&lines=Criando+interfaces+com+carinho;Aprendendo+algo+novo+todo+dia;Transformando+dados+em+hist%C3%B3rias" alt="typing" />
+</p>
 
-🚀 Atualmente, estou aprendendo e explorando tecnologias para desenvolvimento de aplicações e criação de projetos que unam funcionalidade e uma boa experiência para o usuário.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:7DD3FC&height=6&section=header" width="100%" />
+</p>
 
-💡 Interesses
+### 🩵 Quem sou eu
 
-- Desenvolvimento Front-end
-- Desenvolvimento Web
-- Análise e visualização de dados
-- Tecnologia e inovação
+Estou crescendo na área de tecnologia, construindo projetos que unem **funcionalidade** e **boa experiência para quem usa**. Gosto de aprender na prática e de ver uma ideia virar algo real na tela.
 
-🛠️ Tecnologias e ferramentas
+### 💡 O que me interessa
 
-- HTML e CSS
-- JavaScript e TypeScript
-- React
-- Tailwind CSS
-- Git e GitHub
-- Vite
-- Netlify
+- 🎨 Desenvolvimento front-end
+- 🌐 Desenvolvimento web
+- 📊 Análise e visualização de dados
+- ✨ Tecnologia e inovação
 
-🎯 Objetivo
+### 🛠️ Minhas ferramentas
 
-Continuar aprendendo, desenvolver projetos práticos, aprimorar minhas habilidades e conquistar oportunidades para crescer profissionalmente na área de tecnologia.
+<p>
+  <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css3&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=7DD3FC" />
+  <img src="https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=7DD3FC" />
+</p>
 
----
+### 🎯 Meu objetivo
 
-✨ Sempre aprendendo e buscando novos desafios!
+Continuar evoluindo, criar projetos práticos e conquistar oportunidades para crescer profissionalmente.
+
+### 📂 Projetos em destaque
+
+- 🍕 [pizzariadguste](https://github.com/sofiamarques20/pizzariadguste)
+- 🤝 [conectaapae](https://github.com/sofiamarques20/conectaapae)
+
+### 📊 Minhas estatísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sofiamarques20&show_icons=true&theme=transparent&title_color=7DD3FC&icon_color=7DD3FC&text_color=ffffff&bg_color=000000&border_color=7DD3FC" height="150" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7DD3FC,100:000000&height=6&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  🩵 <i>Sempre aprendendo e buscando novos desafios!</i> 🩵
+</p>
