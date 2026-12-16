@@ -51,7 +51,15 @@ Continuar evoluindo, criar projetos práticos e conquistar oportunidades para cr
 ### 📊 Minhas estatísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sofiamarques20&show_icons=true&theme=transparent&title_color=7DD3FC&icon_color=7DD3FC&text_color=ffffff&bg_color=000000&border_color=7DD3FC" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sofiamarques20&show_icons=true&locale=pt-br&theme=transparent&title_color=7DD3FC&icon_color=7DD3FC&text_color=ffffff&bg_color=000000&border_color=7DD3FC" height="150" />
+</p>
+
+### 📫 Vamos conversar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sofia-marques-59b087292?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" />
+  </a>
 </p>
 
 <p align="center">
